@@ -1,0 +1,243 @@
+/* ============================================
+   OpinionAxis Design System - CSS Variables
+   ENHANCED VERSION - Modern & Premium
+   ============================================ */
+
+:root {
+  /* ========== Colors - Enhanced Palette ========== */
+
+  /* Backgrounds - Deeper, richer darks */
+  --bg-primary: #050505;
+  --bg-secondary: #0A0A0B;
+  --bg-tertiary: #111113;
+  --bg-elevated: #18181B;
+  --bg-overlay: rgba(0, 0, 0, 0.85);
+  --bg-hover: #1F1F23;
+
+  /* Glass Effect - More refined */
+  --glass-bg: rgba(17, 17, 19, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.03);
+  --glass-blur: blur(20px);
+
+  /* Accent Colors - Vibrant Orange Gradient */
+  --accent-primary: #FF6B00;
+  --accent-secondary: #FF8F40;
+  --accent-tertiary: #FFB380;
+  --accent-gradient: linear-gradient(135deg, #FF6B00 0%, #FF8F40 50%, #FFB380 100%);
+  --accent-gradient-subtle: linear-gradient(135deg, rgba(255, 107, 0, 0.15) 0%, rgba(255, 143, 64, 0.05) 100%);
+  --accent-glow: 0 0 30px rgba(255, 107, 0, 0.35), 0 0 60px rgba(255, 107, 0, 0.15);
+  --accent-glow-sm: 0 0 15px rgba(255, 107, 0, 0.3);
+
+  /* Semantic Colors - More vivid */
+  --success: #00D26A;
+  --success-light: #4ADE80;
+  --success-bg: rgba(0, 210, 106, 0.12);
+  --success-border: rgba(0, 210, 106, 0.25);
+  --success-glow: 0 0 20px rgba(0, 210, 106, 0.3);
+
+  --info: #3B82F6;
+  --info-light: #60A5FA;
+  --info-bg: rgba(59, 130, 246, 0.12);
+  --info-border: rgba(59, 130, 246, 0.25);
+  --info-glow: 0 0 20px rgba(59, 130, 246, 0.3);
+
+  --warning: #FBBF24;
+  --warning-light: #FCD34D;
+  --warning-bg: rgba(251, 191, 36, 0.12);
+  --warning-border: rgba(251, 191, 36, 0.25);
+
+  --danger: #F43F5E;
+  --danger-light: #FB7185;
+  --danger-bg: rgba(244, 63, 94, 0.12);
+  --danger-border: rgba(244, 63, 94, 0.25);
+
+  /* Text Colors - Better contrast */
+  --text-primary: #FAFAFA;
+  --text-secondary: #A3A3A3;
+  --text-tertiary: #737373;
+  --text-muted: #525252;
+  --text-accent: var(--accent-primary);
+
+  /* Border Colors */
+  --border-primary: rgba(255, 255, 255, 0.08);
+  --border-secondary: rgba(255, 255, 255, 0.04);
+  --border-accent: rgba(255, 107, 0, 0.4);
+  --border-glow: rgba(255, 107, 0, 0.6);
+
+  /* ========== Typography - Modern Fonts ========== */
+
+  /* Primary: Space Grotesk - Modern geometric sans */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
+  /* Secondary: Inter for body text */
+  --font-primary: 'Inter', 'SF Pro Display', system-ui, -apple-system, sans-serif;
+  /* Mono: JetBrains Mono for data */
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+
+  /* Font Sizes - Refined scale */
+  --text-xs: 0.6875rem;
+  /* 11px */
+  --text-sm: 0.8125rem;
+  /* 13px */
+  --text-base: 0.9375rem;
+  /* 15px */
+  --text-lg: 1.0625rem;
+  /* 17px */
+  --text-xl: 1.25rem;
+  /* 20px */
+  --text-2xl: 1.5rem;
+  /* 24px */
+  --text-3xl: 2rem;
+  /* 32px */
+  --text-4xl: 2.5rem;
+  /* 40px */
+  --text-5xl: 3.5rem;
+  /* 56px */
+  --text-6xl: 4.5rem;
+  /* 72px */
+
+  /* Font Weights */
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-black: 900;
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.2;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+
+  /* ========== Spacing ========== */
+
+  --space-px: 1px;
+  --space-0: 0;
+  --space-0-5: 0.125rem;
+  /* 2px */
+  --space-1: 0.25rem;
+  /* 4px */
+  --space-1-5: 0.375rem;
+  /* 6px */
+  --space-2: 0.5rem;
+  /* 8px */
+  --space-2-5: 0.625rem;
+  /* 10px */
+  --space-3: 0.75rem;
+  /* 12px */
+  --space-3-5: 0.875rem;
+  /* 14px */
+  --space-4: 1rem;
+  /* 16px */
+  --space-5: 1.25rem;
+  /* 20px */
+  --space-6: 1.5rem;
+  /* 24px */
+  --space-7: 1.75rem;
+  /* 28px */
+  --space-8: 2rem;
+  /* 32px */
+  --space-9: 2.25rem;
+  /* 36px */
+  --space-10: 2.5rem;
+  /* 40px */
+  --space-12: 3rem;
+  /* 48px */
+  --space-14: 3.5rem;
+  /* 56px */
+  --space-16: 4rem;
+  /* 64px */
+  --space-20: 5rem;
+  /* 80px */
+  --space-24: 6rem;
+  /* 96px */
+
+  /* ========== Border Radius - Softer ========== */
+
+  --radius-xs: 0.25rem;
+  /* 4px */
+  --radius-sm: 0.375rem;
+  /* 6px */
+  --radius-md: 0.5rem;
+  /* 8px */
+  --radius-lg: 0.75rem;
+  /* 12px */
+  --radius-xl: 1rem;
+  /* 16px */
+  --radius-2xl: 1.25rem;
+  /* 20px */
+  --radius-3xl: 1.5rem;
+  /* 24px */
+  --radius-full: 9999px;
+
+  /* ========== Shadows - More depth ========== */
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --shadow-2xl: 0 24px 64px rgba(0, 0, 0, 0.6);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 40px rgba(255, 107, 0, 0.2);
+
+  /* ========== Transitions - Spring-like ========== */
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-circ: cubic-bezier(0.85, 0, 0.15, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  --transition-instant: 100ms var(--ease-out-expo);
+  --transition-fast: 200ms var(--ease-out-expo);
+  --transition-normal: 300ms var(--ease-out-expo);
+  --transition-slow: 500ms var(--ease-out-expo);
+  --transition-slower: 700ms var(--ease-out-expo);
+  --transition-spring: 600ms var(--ease-spring);
+  --transition-bounce: 700ms var(--ease-bounce);
+
+  /* ========== Z-Index ========== */
+
+  --z-base: 0;
+  --z-docked: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-popover: 500;
+  --z-tooltip: 600;
+  --z-toast: 700;
+  --z-max: 9999;
+
+  /* ========== Container ========== */
+
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+  --container-2xl: 1440px;
+  --container-3xl: 1600px;
+}
+
+/* ========== Dark Theme ========== */
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* ========== Selection Color ========== */
+::selection {
+  background-color: rgba(255, 107, 0, 0.3);
+  color: var(--text-primary);
+}

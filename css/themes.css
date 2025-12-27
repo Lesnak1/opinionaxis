@@ -1,0 +1,209 @@
+/* ============================================
+   OpinionAxis - Light Theme Variables
+   ============================================ */
+
+/* Light Theme Override */
+:root.theme-light,
+[data-theme="light"] {
+    /* Backgrounds - Light mode */
+    --bg-primary: #FAFAFA;
+    --bg-secondary: #FFFFFF;
+    --bg-tertiary: #F4F4F5;
+    --bg-elevated: #FFFFFF;
+    --bg-overlay: rgba(0, 0, 0, 0.5);
+    --bg-hover: #E4E4E7;
+
+    /* Glass Effect - Light */
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(0, 0, 0, 0.06);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.03);
+
+    /* Accent stays same */
+    --accent-primary: #EA580C;
+    --accent-secondary: #F97316;
+    --accent-glow: 0 0 30px rgba(234, 88, 12, 0.2);
+    --accent-glow-sm: 0 0 15px rgba(234, 88, 12, 0.2);
+
+    /* Semantic - Slightly darker for visibility */
+    --success: #16A34A;
+    --success-light: #22C55E;
+    --success-bg: rgba(22, 163, 74, 0.1);
+    --success-border: rgba(22, 163, 74, 0.2);
+
+    --info: #2563EB;
+    --info-light: #3B82F6;
+    --info-bg: rgba(37, 99, 235, 0.1);
+    --info-border: rgba(37, 99, 235, 0.2);
+
+    --warning: #D97706;
+    --warning-light: #F59E0B;
+    --warning-bg: rgba(217, 119, 6, 0.1);
+    --warning-border: rgba(217, 119, 6, 0.2);
+
+    --danger: #DC2626;
+    --danger-light: #EF4444;
+    --danger-bg: rgba(220, 38, 38, 0.1);
+    --danger-border: rgba(220, 38, 38, 0.2);
+
+    /* Text Colors - Dark text on light bg */
+    --text-primary: #18181B;
+    --text-secondary: #52525B;
+    --text-tertiary: #71717A;
+    --text-muted: #A1A1AA;
+
+    /* Border Colors */
+    --border-primary: rgba(0, 0, 0, 0.1);
+    --border-secondary: rgba(0, 0, 0, 0.05);
+    --border-accent: rgba(234, 88, 12, 0.4);
+
+    /* Shadows - Lighter for light mode */
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.12);
+    --shadow-2xl: 0 24px 64px rgba(0, 0, 0, 0.15);
+
+    color-scheme: light;
+}
+
+/* Light mode body background */
+.theme-light body,
+[data-theme="light"] body {
+    background-color: var(--bg-primary);
+}
+
+/* Light mode background gradient */
+.theme-light body::before,
+[data-theme="light"] body::before {
+    background:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(234, 88, 12, 0.05) 0%, transparent 50%),
+        radial-gradient(ellipse 60% 40% at 100% 0%, rgba(249, 115, 22, 0.03) 0%, transparent 40%),
+        radial-gradient(ellipse 60% 40% at 0% 100%, rgba(37, 99, 235, 0.02) 0%, transparent 40%);
+}
+
+/* Light mode cards */
+.theme-light .card,
+[data-theme="light"] .card {
+    background: var(--glass-bg);
+    border-color: var(--glass-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.theme-light .card:hover,
+[data-theme="light"] .card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* Light mode stat cards */
+.theme-light .stat-card,
+[data-theme="light"] .stat-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Light mode header */
+.theme-light .app-header,
+[data-theme="light"] .app-header {
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid var(--border-secondary);
+}
+
+/* Light mode inputs */
+.theme-light .input,
+[data-theme="light"] .input {
+    background: var(--bg-primary);
+    border-color: var(--border-primary);
+}
+
+/* Light mode tabs */
+.theme-light .tabs,
+[data-theme="light"] .tabs {
+    background: var(--bg-tertiary);
+}
+
+.theme-light .tab,
+[data-theme="light"] .tab {
+    color: var(--text-secondary);
+}
+
+.theme-light .tab:hover,
+[data-theme="light"] .tab:hover {
+    background: var(--bg-secondary);
+}
+
+/* Light mode buttons */
+.theme-light .btn-secondary,
+[data-theme="light"] .btn-secondary {
+    background: var(--bg-secondary);
+    border-color: var(--border-primary);
+}
+
+.theme-light .btn-ghost:hover,
+[data-theme="light"] .btn-ghost:hover {
+    background: var(--bg-tertiary);
+}
+
+/* Light mode badges */
+.theme-light .badge-default,
+[data-theme="light"] .badge-default {
+    background: var(--bg-tertiary);
+    color: var(--text-secondary);
+}
+
+/* Light mode market items */
+.theme-light .market-item,
+[data-theme="light"] .market-item {
+    background: var(--bg-secondary);
+    border-color: var(--border-secondary);
+}
+
+/* Light mode countdown */
+.theme-light .countdown-item,
+[data-theme="light"] .countdown-item {
+    background: var(--bg-secondary);
+    border-color: var(--border-secondary);
+}
+
+/* Light mode leaderboard */
+.theme-light .leaderboard-item,
+[data-theme="light"] .leaderboard-item {
+    border-color: var(--border-secondary);
+}
+
+/* Light mode scrollbar */
+.theme-light ::-webkit-scrollbar-thumb,
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+    background: var(--bg-tertiary);
+}
+
+.theme-light ::-webkit-scrollbar-thumb:hover,
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+/* Light mode selection */
+.theme-light ::selection,
+[data-theme="light"] ::selection {
+    background-color: rgba(234, 88, 12, 0.2);
+}
+
+/* Light mode footer */
+.theme-light .footer,
+[data-theme="light"] .footer {
+    background: var(--bg-secondary);
+}
+
+/* Smooth theme transition */
+html {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body,
+.card,
+.btn,
+.input,
+.app-header {
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
